@@ -1,0 +1,13 @@
+https://github.com/lutfailham96/libernet
+
+opkg update && opkg install bash curl
+
+bash -c "$(curl -sko - 'https://raw.githubusercontent.com/lutfailham96/libernet/main/install.sh')"
+
+
+#update
+bash ~/Downloads/libernet/update.sh
+
+
+#remove libernet
+rm -rf ~/Downloads/libernet

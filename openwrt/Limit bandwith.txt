@@ -1,0 +1,2 @@
+#limit bandwith
+opkg update && opkg install luci-app-nft-qos

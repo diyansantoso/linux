@@ -1,0 +1,40 @@
+Install wrtbwmon:
+
+https://github.com/Kiougar/luci-wrtbwmon
+https://github.com/Kiougar/luci-wrtbwmon/releases
+https://github.com/pyrovski/wrtbwmon
+
+
+
+Step:
+//install wrtbwmon
+cd /tmp	
+curl -LO https://github.com/pyrovski/wrtbwmon/releases/download/0.36/wrtbwmon_0.36_all.ipk
+opkg install /tmp/wrtbwmon_0.36_all.ipk
+
+//install luci wrtbwmon
+cd /tmp	
+curl -LO https://github.com/Kiougar/luci-wrtbwmon/releases/download/v0.8.3/luci-wrtbwmon_v0.8.3_all.ipk
+opkg install luci-wrtbwmon_v0.8.3_all.ipk
+
+
+//add to schedule
+* * * * * /usr/sbin/wrtbwmon update /root/usage.db
+0 * * * * /usr/sbin/wrtbwmon publish /root/usage.db /www/usage.htm
+
+jika pakai install luci wrtbwmon :
+setting di luci dulu
+0 * * * * /usr/sbin/wrtbwmon publish /etc/config/usage.db /www/usage.htm
+
+
+//add to crontab
+/etc/init.d/cron start
+/etc/init.d/cron enable
+
+
+config manual:
+Setup: wrtbwmon setup
+Update table: wrtbwmon update /tmp/usage.db (you can place the data table anywhere)
+Create html page: wrtbwmon publish /tmp/usage.db /tmp/usage.htm
+Dump table to terminal: wrtbwmon dump /tmp/usage.db
+Remove: wrtbwmon remove

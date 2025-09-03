@@ -1,0 +1,2 @@
+dd if=orig.bin of=tplink.bin skip=257 bs=512
+mtd -r write /tmp/tplink.bin firmware

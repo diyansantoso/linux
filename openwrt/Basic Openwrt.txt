@@ -1,0 +1,15 @@
+Basic Openwrt :
+
+
+opkg update
+opkg install nano
+
+
+//install-limit-bandwith
+opkg update && opkg install luci-app-nft-qos 
+//USB tethering :
+opkg update && opkg install kmod-usb-net-rndis kmod-nls-base kmod-usb-core kmod-usb-net kmod-usb-net-cdc-ether kmod-usb2 kmod-usb-net-ipheth usbmuxd libimobiledevice usbutils hub-ctrl
+//install-Package-Modem-hilinks
+opkg install kmod-usb-storage kmod-usb-net-cdc-ether comgt-ncm kmod-usb-net-huawei-cdc-ncm usb-modeswitch
+//
+opkg install nano kmod-usb-core kmod-usb-storage kmod-usb-uhci kmod-usb-ohci kmod-usb2 kmod-usb3 kmod-usb-storage-uas kmod-usb-ohci-pci kmod-usb2-pci usbutils ntfs-3g fdisk block-mount e2fsprogs kmod-fs-ext4 f2fs-tools kmod-fs-f2fs hdparm luci-app-hd-idle kmod-usb-storage block-mount
