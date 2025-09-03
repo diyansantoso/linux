@@ -1,0 +1,13 @@
+#!/bin/bash
+dialog --title "InputBox - digunakan untuk menerima masukan data" --backtitle "Belajar Bash Script" --inputbox "Masukan Nama" 8 60 2>/tmp/input.$$
+
+sel=$?
+
+na=`cat /tmp/input.$$`
+case $sel in
+  0) echo "Hallo $na";;
+  1) echo "Anda menekan tombol CANCEL";;
+  255) echo "Anda meneken tombol [ESCAPE]";;
+esac
+
+rm -f /tmp/input.$$

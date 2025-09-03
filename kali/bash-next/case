@@ -1,0 +1,52 @@
+#!/bin/bash
+clear
+
+Tanggal(){
+read -p"Menampilkan Tanggal" an
+if [[$an == 'y' || $an == "Y"]]; then
+echo "$(date)"
+else
+clear
+sleep 2
+exit
+fi
+}
+
+
+Calender(){ 
+read -p"Menampilkan Tanggal" an
+if [[$an == 'y' || $an == "Y"]]; then
+echo "$(cal)"
+else
+clear
+sleep 2
+exit
+fi
+} 
+
+case $1 in
+"1")
+Tanggal;exit
+;;
+esac
+
+case $1 in
+"2")
+Calender;exit
+;;
+esac
+
+
+clear
+echo -e "$DB ******************************************************"
+echo -e "$DB ******************************************************"
+echo -e " **                                                  **"
+echo -e "$DB **$R      SELAMAT DATANG DI AIN (AUTO INSTALLER)      $DB**"
+echo -e " **                                                  **"
+echo -e "$DB ******************************************************"
+echo -e "$DB **$Y       PILIH TOOLS YANG AKAN DI INSTALL!!!        $DB**"
+echo -e "$DB ******************************************************"
+echo -e "$DB **$G        DAFTAR :                    *  PERINTAH : $DB**"
+echo -e "$DB **$G INSTALL XDERM-MINI                 *    ain 1    $DB**"
+echo -e "$DB **$G INSTALL XDERM-MINI-GUI             *    ain 2    $DB**"
+exit

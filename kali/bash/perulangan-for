@@ -1,0 +1,9 @@
+#!/bin/bash
+#for perulangan daftar list yang di berikan contohnya list 1 sampai dengan 5
+
+for value in {1..10}
+do
+  echo "Perulangan ke-$value"
+done
+
+echo "Selesai"

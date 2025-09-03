@@ -1,0 +1,11 @@
+#!/bin/bash
+#while perulangan berdasarkan kondisi, jadi selama kondisi masih terpenuhi maka akan terus melakukan pengulangan, contoh di bawah perulangan terus berjalan selama variable angka kurang dari 10
+
+angka=1
+while [ $angka -le 10 ]
+do
+  echo "Perulangan while ke-$angka"
+  #penambahan variable angka 1 setiap perulangan
+  ((angka++)) 
+done
+echo "Selesai"

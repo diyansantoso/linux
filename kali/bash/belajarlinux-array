@@ -1,0 +1,24 @@
+#!/bin/bash
+
+#array dengan index
+vokalis=("Anggun" "Afgan" "Rosa" "Ariel")
+
+#print index ke 3
+echo ${vokalis[2]} # output: Rosa
+
+#print semua array
+echo ${vokalis[*]} # output: Aggun Afgan Rosa Ariel
+
+#print index array
+echo ${!vokalis[*]} # output: 0 1 2 3
+
+#tambah array
+vokalis+=(Anji) # tambah anji ke dalam array
+
+#hapus salah satu array
+unset vokalis[0]  # hapus Anggun dari array 
+
+#print jumlah array 
+echo ${#vokalis[*]} # output: 4
+
+echo ${vokalis[*]} # output: Afgan Rosa Ariel Anji

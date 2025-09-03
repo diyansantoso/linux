@@ -1,0 +1,9 @@
+#!/bin/bash
+#Contoh perulangan for untuk menampilkan daftar file didalam folder
+
+daftarfile=/home/kali/Desktop/bash/*
+
+for namafile in $daftarfile
+do
+  echo $(basename $namafile)
+done

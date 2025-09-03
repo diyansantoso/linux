@@ -1,0 +1,17 @@
+#!/bin/bash
+#---------------------------------------
+#  Belajar Membuat Script denagn Bash
+#  Creator Diyan Santoso
+#---------------------------------------
+
+# *Warna Text Installer*
+mer='\033[1;31m]' #merah
+hij=#-- Warna Teks Installer
+RED='\033[1;31m' # Merah Muda
+GRE='\033[1;32m' # Hijau Muda
+CYA='\033[0;36m' # Biru Muda
+YEL='\033[1;33m' # Kuning
+NOR='\033[1;37m' # Putih
+bir=
+kun=
+put=

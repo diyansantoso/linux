@@ -1,0 +1,26 @@
+#!/bin/bash
+while :
+ do
+	clear
+	echo "---------------------------------------------"
+	echo "-----------------Menu Utama------------------"
+	echo "[1] Menampilkan Tanggal/Jam Hari ini"
+	echo "[2] Menmapilkan daftar file di directori ini"
+	echo "[3] Menampilkan Kalender"
+	echo "[4] Memulai text Editor unutk menulis teks"
+	echo "[5] Keluar"
+	echo "============================="
+	echo -n "Pilihan Anda [1-5]:"
+	read yourch
+	case $yourch in
+		1) echo "Hari ini: `date` , tekan sembarang tombol... "
+read ;;
+		2) echo "File di `pwd`" ; ls -l; echo "Tekan Sembarang tombol..."; read;;
+		3) cal; echo "tekan sembarang tombol... "; read;;
+		4) nano;;
+		5) exit 0;;
+		*) echo "ops!!! Pilih 1,2,3,4 atau 5 saja";
+		   echo "tekan sembarang tombol... "; read;;
+esac
+
+done

@@ -1,0 +1,29 @@
+#!/bin/bash
+#Apabila parameter belum lengkap maka muncul petunjuk
+if ( test $# != 1);
+then 
+  echo "Parameter tidak lengkap!"
+  echo "Petunjuk: $0 [A/B/C]"
+  exit
+
+
+fi
+#menerima parameter pertama (GOlongan)
+#dimasukan ke dalam variabel gol
+gol=$1
+
+#jika gol=A mka gaji=75000
+if ["$gol" == "A"]
+then
+  gaji=750000
+elif ["$gol" == "B"]
+then
+  gaji=800000
+elif ["$gol" == "C"]
+then
+  gaji=900000
+else
+  gaji=0
+fi
+
+echo "Golongan : $gol, makan Gajinya: Rp. $gaji"

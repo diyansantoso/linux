@@ -1,0 +1,2 @@
+#!/bin/bash
+dialog --title "Belajar Linux Dialog" --backtitle "Belajar Bash Script" --infobox "Dialog ini disebut denagn Infobox, digunakan menampilkan informasi dilayar monitor, pembuatan tool ini adalah Lam dan Stuart Herbert. Tekan sembarang tombol... " 7 50 ; read
